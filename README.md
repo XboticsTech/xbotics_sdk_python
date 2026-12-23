@@ -130,8 +130,8 @@ Feel free to open issues or pull requests.
 <div align="center">
 
 [![Website](https://img.shields.io/badge/Website-Xbotics-black?)](https://www.pndbotics.com)
-[![Twitter](https://img.shields.io/badge/X-Follow-1DA1F2?logo=twitter&logoColor=white)](https://x.com/PNDbotics)
-[![YouTube](https://img.shields.io/badge/YouTube-ff0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@PNDbotics)
+[![X · @XboticsTech](https://img.shields.io/badge/X-%40XboticsTech-111111?logo=x&logoColor=white)](https://x.com/XboticsTech)
+[![YouTube · @XboticsTech](https://img.shields.io/badge/YouTube-%40XboticsTech-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@XboticsTech)
 [![Bilibili](https://img.shields.io/badge/-bilibili-ff69b4?style=flat&labelColor=ff69b4&logo=bilibili&logoColor=white)](https://space.bilibili.com/303744535)
 
 **⭐ Star us on GitHub — it helps!**
