@@ -10,14 +10,14 @@
 ![Version](https://img.shields.io/badge/Version-1.0.3-2563EB?style=flat-square)
 ![Supported Robot](https://img.shields.io/badge/Supported-Adam_Lite/Standard/Pro-4f46e5?style=flat-square)
 [![License](https://img.shields.io/badge/License-BSD--3--Clause-059669?style=flat-square)](https://opensource.org/licenses/BSD-3-Clause)
-[![Issues](https://img.shields.io/badge/issues-open-EF4444?style=flat-square)](https://github.com/pndbotics/pnd_sdk_python/issues)
+[![Issues](https://img.shields.io/badge/issues-open-EF4444?style=flat-square)](https://github.com/XboticsTech/xbotics_sdk_python/issues)
 
-**Lightweight Python bindings for PND SDK, supporting robot state acquisition and low‑level control via DDS communication.**
+**Lightweight Python bindings for Xbotics SDK, supporting robot state acquisition and low‑level control via DDS communication.**
 
 </div>
 
 ## ✨ Features
-- Pythonic interface for **PND LowCmd / LowState**
+- Pythonic interface for **Xbotics LowCmd / LowState**
 - Supports **request–response** and **topic publish/subscribe**
 - Works both with **real robots** and **simulators**
 
@@ -39,11 +39,13 @@
 - opencv-python  
 
 ### Install from Source
+
+The repository name is `xbotics_sdk_python`. Existing applications continue to import `pndbotics_sdk_py`.
 ```bash
 cd ~
 sudo apt install python3-pip
-git clone https://github.com/pndbotics/pnd_sdk_python.git
-cd pnd_sdk_python
+git clone https://github.com/XboticsTech/xbotics_sdk_python.git
+cd xbotics_sdk_python
 pip3 install -e .
 ```
 
@@ -61,7 +63,7 @@ https://wiki.pndbotics.com
 
 ### Open-arm Example
 ```bash
-cd ~/pnd_sdk_python/example/low_level/adam_lite
+cd ~/xbotics_sdk_python/example/low_level/adam_lite
 python3 open_arm.py 
 ```
 
@@ -82,9 +84,9 @@ cmake .. -DCMAKE_INSTALL_PREFIX=../install
 cmake --build . --target install
 ```
 
-Then install **pnd_sdk_python**:
+Then install **xbotics_sdk_python**:
 ```bash
-cd ~/pnd_sdk_python
+cd ~/xbotics_sdk_python
 export CYCLONEDDS_HOME=~/cyclonedds/install
 pip3 install -e .
 ```
@@ -103,15 +105,15 @@ Feel free to open issues or pull requests.
 
 ## 📖 Reference
 
-- [pnd_mujoco](https://github.com/pndbotics/pnd_mujoco)
+- [xbotics_mujoco](https://github.com/XboticsTech/xbotics_mujoco)
 
 
 ## 📞 Contact
 
 - Email: info@pndbotics.com
 - Wiki: https://wiki.pndbotics.com  
-- SDK: https://github.com/pndbotics/pnd_sdk_python  
-- Issues: https://github.com/pndbotics/pnd_mujoco/issues
+- SDK: https://github.com/XboticsTech/xbotics_sdk_python
+- Issues: https://github.com/XboticsTech/xbotics_sdk_python/issues
 
 ## 📜 Version Log
 
@@ -127,8 +129,8 @@ Feel free to open issues or pull requests.
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-PNDbotics-black?)](https://www.pndbotics.com)
-[![Twitter](https://img.shields.io/badge/Twitter-@PNDbotics-1DA1F2?logo=twitter&logoColor=white)](https://x.com/PNDbotics)
+[![Website](https://img.shields.io/badge/Website-Xbotics-black?)](https://www.pndbotics.com)
+[![Twitter](https://img.shields.io/badge/X-Follow-1DA1F2?logo=twitter&logoColor=white)](https://x.com/PNDbotics)
 [![YouTube](https://img.shields.io/badge/YouTube-ff0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@PNDbotics)
 [![Bilibili](https://img.shields.io/badge/-bilibili-ff69b4?style=flat&labelColor=ff69b4&logo=bilibili&logoColor=white)](https://space.bilibili.com/303744535)
 
